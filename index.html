@@ -1,0 +1,1012 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<meta name="theme-color" content="#081118">
+<meta name="description" content="Grand Vista Hotel - Comfortable rooms, modern facilities and easy booking.">
+
+<title>Grand Vista Hotel | Stay Comfortable</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+:root{
+    --bg:#081118;
+    --card:rgba(255,255,255,.06);
+    --line:rgba(255,255,255,.12);
+    --text:#fff;
+    --muted:#b5c1c8;
+    --gold:#e1b66b;
+    --cyan:#65c8d9;
+}
+
+body{
+    font-family:system-ui,-apple-system,"Segoe UI",sans-serif;
+    background:
+    radial-gradient(circle at 85% 10%,#28617355,transparent 30%),
+    var(--bg);
+    color:var(--text);
+    line-height:1.6;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+.container{
+    width:min(1120px,92%);
+    margin:auto;
+}
+
+/* NAVBAR */
+
+header{
+    position:fixed;
+    top:0;
+    width:100%;
+    z-index:20;
+    background:#081118ee;
+    backdrop-filter:blur(16px);
+    border-bottom:1px solid var(--line);
+}
+
+.nav{
+    height:70px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.logo{
+    font-size:21px;
+    font-weight:850;
+}
+
+.logo span{
+    color:var(--gold);
+}
+
+.links{
+    display:flex;
+    gap:23px;
+    align-items:center;
+    font-size:13px;
+}
+
+.links a:hover{
+    color:var(--gold);
+}
+
+.nav-btn{
+    background:var(--gold);
+    color:#111820 !important;
+    padding:9px 14px;
+    border-radius:9px;
+    font-weight:800;
+}
+
+.menu{
+    display:none;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* HERO */
+
+.hero{
+    min-height:100vh;
+    padding-top:70px;
+    display:flex;
+    align-items:center;
+    background:
+    linear-gradient(135deg,transparent,#1d3b4650);
+}
+
+.hero-grid{
+    display:grid;
+    grid-template-columns:1fr .95fr;
+    gap:50px;
+    align-items:center;
+}
+
+.badge{
+    display:inline-block;
+    border:1px solid var(--line);
+    padding:7px 13px;
+    border-radius:30px;
+    color:#f0d08f;
+    font-size:12px;
+    margin-bottom:20px;
+}
+
+h1{
+    font-size:clamp(45px,7vw,78px);
+    line-height:1.03;
+    letter-spacing:-3px;
+    margin-bottom:19px;
+}
+
+.accent{
+    background:linear-gradient(
+        90deg,
+        #fff,
+        var(--gold),
+        var(--cyan)
+    );
+    -webkit-background-clip:text;
+    color:transparent;
+}
+
+.hero p{
+    color:var(--muted);
+    font-size:17px;
+    max-width:600px;
+    margin-bottom:27px;
+}
+
+.btn{
+    display:inline-block;
+    padding:13px 20px;
+    border-radius:11px;
+    font-weight:800;
+    font-size:14px;
+    margin-right:8px;
+    transition:.3s;
+}
+
+.primary{
+    background:linear-gradient(
+        100deg,
+        var(--gold),
+        #c98e3f
+    );
+    color:#111820;
+}
+
+.outline{
+    border:1px solid var(--line);
+    background:#ffffff08;
+}
+
+.btn:hover{
+    transform:translateY(-3px);
+}
+
+.hero-art{
+    min-height:420px;
+    border:1px solid var(--line);
+    border-radius:30px;
+    background:
+    linear-gradient(
+        145deg,
+        #28536155,
+        #e1b66b10
+    ),
+    var(--card);
+    display:grid;
+    place-items:center;
+    position:relative;
+    overflow:hidden;
+    box-shadow:0 25px 70px #0006;
+}
+
+.hotel-icon{
+    font-size:145px;
+    filter:drop-shadow(0 20px 20px #0008);
+}
+
+.tag{
+    position:absolute;
+    background:#fff;
+    color:#10202a;
+    padding:10px 14px;
+    border-radius:13px;
+    font-weight:850;
+    box-shadow:0 10px 30px #0005;
+}
+
+.t1{
+    top:25px;
+    left:20px;
+}
+
+.t2{
+    bottom:25px;
+    right:20px;
+}
+
+/* SECTIONS */
+
+section{
+    padding:88px 0;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:45px;
+}
+
+.title small{
+    color:var(--gold);
+    text-transform:uppercase;
+    letter-spacing:2px;
+    font-weight:850;
+    font-size:12px;
+}
+
+.title h2{
+    font-size:42px;
+    margin:7px 0;
+}
+
+.title p{
+    color:var(--muted);
+    max-width:670px;
+    margin:auto;
+}
+
+/* ROOMS */
+
+.rooms{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:18px;
+}
+
+.room{
+    border:1px solid var(--line);
+    border-radius:20px;
+    overflow:hidden;
+    background:var(--card);
+    transition:.3s;
+}
+
+.room:hover{
+    transform:translateY(-6px);
+    border-color:#e1b66b66;
+}
+
+.room-top{
+    height:150px;
+    display:grid;
+    place-items:center;
+    background:
+    linear-gradient(
+        135deg,
+        #264b57,
+        #162b34
+    );
+    font-size:65px;
+}
+
+.room-body{
+    padding:22px;
+}
+
+.room-body p{
+    color:var(--muted);
+    font-size:13px;
+    margin:7px 0 13px;
+}
+
+.room-price{
+    color:var(--gold);
+    font-weight:850;
+    font-size:20px;
+}
+
+.room-price span{
+    color:var(--muted);
+    font-size:11px;
+    font-weight:500;
+}
+
+/* FACILITIES */
+
+.facilities{
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:14px;
+}
+
+.facility{
+    padding:22px;
+    border:1px solid var(--line);
+    border-radius:17px;
+    background:var(--card);
+    text-align:center;
+    font-size:25px;
+}
+
+.facility b{
+    display:block;
+    font-size:15px;
+    margin:7px 0 3px;
+}
+
+.facility span{
+    font-size:12px;
+    color:var(--muted);
+}
+
+/* GALLERY */
+
+.gallery{
+    display:grid;
+    grid-template-columns:1.2fr .8fr .8fr;
+    gap:12px;
+}
+
+.gallery div{
+    min-height:150px;
+    border-radius:18px;
+    border:1px solid var(--line);
+    display:grid;
+    place-items:center;
+    font-size:55px;
+    background:
+    linear-gradient(
+        135deg,
+        #284c58,
+        #18252d
+    );
+}
+
+.gallery .big{
+    grid-row:span 2;
+    min-height:312px;
+}
+
+/* BOOKING */
+
+.booking{
+    max-width:900px;
+    margin:auto;
+    padding:50px;
+    text-align:center;
+    border-radius:26px;
+    border:1px solid var(--line);
+    background:
+    linear-gradient(
+        135deg,
+        #e1b66b16,
+        #65c8d912
+    );
+}
+
+.booking p{
+    color:var(--muted);
+    margin:10px auto 24px;
+}
+
+/* CONTACT */
+
+.info{
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:15px;
+}
+
+.info div{
+    padding:22px;
+    border:1px solid var(--line);
+    border-radius:17px;
+    background:var(--card);
+    text-align:center;
+    font-size:24px;
+}
+
+.info b{
+    display:block;
+    font-size:15px;
+    margin-bottom:5px;
+}
+
+.info span{
+    font-size:13px;
+    color:var(--muted);
+}
+
+/* FOOTER */
+
+footer{
+    padding:30px;
+    text-align:center;
+    border-top:1px solid var(--line);
+    color:var(--muted);
+    font-size:13px;
+}
+
+/* WHATSAPP */
+
+.float{
+    position:fixed;
+    right:20px;
+    bottom:20px;
+    width:58px;
+    height:58px;
+    border-radius:50%;
+    display:grid;
+    place-items:center;
+    background:#25D366;
+    font-size:27px;
+    z-index:30;
+    box-shadow:0 10px 30px #25d36655;
+}
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+    .rooms{
+        grid-template-columns:1fr;
+    }
+
+    .facilities{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .gallery{
+        grid-template-columns:1fr 1fr;
+    }
+
+    .gallery .big{
+        grid-row:auto;
+        min-height:180px;
+    }
+
+}
+
+@media(max-width:800px){
+
+    .links{
+        display:none;
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        padding:18px;
+        background:var(--bg);
+        flex-direction:column;
+    }
+
+    .links.show{
+        display:flex;
+    }
+
+    .menu{
+        display:block;
+    }
+
+    .hero-grid{
+        grid-template-columns:1fr;
+    }
+
+    .hero-art{
+        min-height:280px;
+    }
+
+    .facilities,
+    .gallery,
+    .info{
+        grid-template-columns:1fr;
+    }
+
+    section{
+        padding:70px 0;
+    }
+
+    .title h2{
+        font-size:34px;
+    }
+
+    .booking{
+        padding:35px 20px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<div class="container nav">
+
+<a class="logo" href="#home">
+Grand Vista <span>Hotel</span>
+</a>
+
+<div
+class="menu"
+onclick="document.querySelector('.links').classList.toggle('show')">
+☰
+</div>
+
+<nav class="links">
+
+<a href="#home">Home</a>
+<a href="#rooms">Rooms</a>
+<a href="#facilities">Facilities</a>
+<a href="#gallery">Gallery</a>
+<a href="#contact">Contact</a>
+
+<a class="nav-btn" href="#booking">
+Book Now
+</a>
+
+</nav>
+
+</div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="container hero-grid">
+
+<div>
+
+<div class="badge">
+🏨 Comfort • Convenience • Hospitality
+</div>
+
+<h1>
+Stay Comfortable.<br>
+
+<span class="accent">
+Feel at Home.
+</span>
+
+</h1>
+
+<p>
+Clean rooms, modern facilities and warm hospitality —
+a comfortable stay for business trips, family visits
+and holidays.
+</p>
+
+<a
+class="btn primary"
+href="#rooms">
+
+Explore Rooms →
+
+</a>
+
+<a
+class="btn outline"
+href="#booking">
+
+📅 Check Availability
+
+</a>
+
+</div>
+
+
+<div class="hero-art">
+
+<div class="hotel-icon">
+🏨
+</div>
+
+<div class="tag t1">
+⭐ Comfortable Stay
+</div>
+
+<div class="tag t2">
+📍 Great Location
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- ROOMS -->
+
+<section id="rooms">
+
+<div class="container">
+
+<div class="title">
+
+<small>
+Our Rooms
+</small>
+
+<h2>
+Choose Your Stay
+</h2>
+
+<p>
+Sample room details — replace these with your hotel's
+actual rooms, photos and rates.
+</p>
+
+</div>
+
+
+<div class="rooms">
+
+
+<div class="room">
+
+<div class="room-top">
+🛏️
+</div>
+
+<div class="room-body">
+
+<h3>
+Standard Room
+</h3>
+
+<p>
+Comfortable room with Wi-Fi, TV,
+attached bathroom and housekeeping.
+</p>
+
+<div class="room-price">
+₹1,499
+<span>/ night</span>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="room">
+
+<div class="room-top">
+🛋️
+</div>
+
+<div class="room-body">
+
+<h3>
+Deluxe Room
+</h3>
+
+<p>
+Spacious room with upgraded comfort,
+seating area, Wi-Fi and breakfast option.
+</p>
+
+<div class="room-price">
+₹2,499
+<span>/ night</span>
+</div>
+
+</div>
+
+</div>
+
+
+<div class="room">
+
+<div class="room-top">
+👑
+</div>
+
+<div class="room-body">
+
+<h3>
+Family Suite
+</h3>
+
+<p>
+Extra space for families with comfortable
+beds, seating and premium facilities.
+</p>
+
+<div class="room-price">
+₹3,999
+<span>/ night</span>
+</div>
+
+</div>
+
+</div>
+
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- FACILITIES -->
+
+<section id="facilities">
+
+<div class="container">
+
+<div class="title">
+
+<small>
+Hotel Facilities
+</small>
+
+<h2>
+Everything You Need
+</h2>
+
+<p>
+Useful facilities to make every stay
+easy and comfortable.
+</p>
+
+</div>
+
+
+<div class="facilities">
+
+<div class="facility">
+📶
+<b>Free Wi-Fi</b>
+<span>Stay connected</span>
+</div>
+
+<div class="facility">
+🚗
+<b>Parking</b>
+<span>Convenient parking</span>
+</div>
+
+<div class="facility">
+🍳
+<b>Breakfast</b>
+<span>Start your day well</span>
+</div>
+
+<div class="facility">
+🧹
+<b>Housekeeping</b>
+<span>Clean & comfortable</span>
+</div>
+
+<div class="facility">
+❄️
+<b>AC Rooms</b>
+<span>Climate comfort</span>
+</div>
+
+<div class="facility">
+📺
+<b>Smart TV</b>
+<span>In-room entertainment</span>
+</div>
+
+<div class="facility">
+🕐
+<b>24/7 Reception</b>
+<span>Guest assistance</span>
+</div>
+
+<div class="facility">
+📍
+<b>Great Location</b>
+<span>Near key places</span>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- GALLERY -->
+
+<section id="gallery">
+
+<div class="container">
+
+<div class="title">
+
+<small>
+Gallery
+</small>
+
+<h2>
+Explore the Hotel
+</h2>
+
+<p>
+Replace these demo visuals with real hotel
+photos when presenting to a client.
+</p>
+
+</div>
+
+
+<div class="gallery">
+
+<div class="big">
+🏨
+</div>
+
+<div>
+🛏️
+</div>
+
+<div>
+🛋️
+</div>
+
+<div>
+🍽️
+</div>
+
+<div>
+🌿
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- BOOKING -->
+
+<section id="booking">
+
+<div class="container">
+
+<div class="booking">
+
+<h2>
+Planning Your Stay?
+</h2>
+
+<p>
+Send your dates and preferred room on WhatsApp
+to enquire about availability and booking.
+</p>
+
+<a
+class="btn primary"
+href="https://wa.me/?text=Hello%20Grand%20Vista%20Hotel%2C%20I%20want%20to%20check%20room%20availability.%0ACheck-in%3A%0ACheck-out%3A%0ARoom%20Type%3A%0AGuests%3A"
+target="_blank">
+
+💬 Enquire on WhatsApp
+
+</a>
+
+</div>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section id="contact">
+
+<div class="container">
+
+<div class="title">
+
+<small>
+Visit Us
+</small>
+
+<h2>
+Find Your Way to Us
+</h2>
+
+<p>
+123 Main Road, Your City · Check-in 12:00 PM ·
+Check-out 11:00 AM
+</p>
+
+</div>
+
+
+<div class="info">
+
+<div>
+
+📍
+
+<b>
+Location
+</b>
+
+<span>
+123 Main Road, Your City
+</span>
+
+</div>
+
+
+<div>
+
+🕐
+
+<b>
+Reception
+</b>
+
+<span>
+Open 24 hours
+</span>
+
+</div>
+
+
+<div>
+
+💬
+
+<b>
+Bookings
+</b>
+
+<span>
+WhatsApp & Phone
+</span>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<footer>
+
+© <span id="year"></span>
+Grand Vista Hotel ·
+Demo Website by Gangadhar Web Studio
+
+</footer>
+
+
+<a
+class="float"
+href="https://wa.me/?text=Hello%20Grand%20Vista%20Hotel%2C%20I%20want%20to%20check%20room%20availability."
+target="_blank"
+aria-label="WhatsApp">
+
+💬
+
+</a>
+
+
+<script>
+
+document
+.getElementById("year")
+.textContent =
+new Date().getFullYear();
+
+</script>
+
+</body>
+</html>
